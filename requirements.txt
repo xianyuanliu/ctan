@@ -29,7 +29,7 @@ dataclasses==0.8
 decorator==4.4.2
 defusedxml==0.7.1
 distlib==0.3.4
-docutils==0.17.1
+docutils==0.23.1
 entrypoints==0.4
 filelock==3.4.1
 flake8==3.9.2
