@@ -114,7 +114,7 @@ pycodestyle==2.7.0
 pycparser==2.21
 pydantic==1.9.1
 pyDeprecate==0.3.1
-pydicom==2.3.0
+pydicom==2.4.5
 pyflakes==2.3.1
 Pygments==2.15.0
 -e git+https://github.com/XianyuanLiu/pykale.git@ff0952c253fc0919714c042be8d649635feedae8#egg=pykale
